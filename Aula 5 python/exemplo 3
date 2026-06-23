@@ -1,0 +1,15 @@
+
+idades = [34, 25, 12]
+
+print(idades)
+
+idades.sort()
+
+print(idades)
+
+nomes = ["Marlon","Celso", "Daniel", "Felipe"]
+
+print(nomes)
+nomes.sort()
+
+print(nomes)
